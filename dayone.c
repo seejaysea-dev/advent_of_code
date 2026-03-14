@@ -2,7 +2,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-#include "../utils/utils.h"
+#include "utils/utils.h"
 
 int part_one(char *file_name) {
   FILE *file = fopen(file_name, "r");
